@@ -20,6 +20,7 @@ export default function Footer() {
             <a href={`mailto:${contact.email}`} className="text-paper transition-colors hover:text-accent">{contact.email} ↗</a>
             <a href={contact.github} target="_blank" rel="noreferrer" className="text-paper transition-colors hover:text-accent">GitHub ↗</a>
             <a href={contact.linkedin} target="_blank" rel="noreferrer" className="text-paper transition-colors hover:text-accent">LinkedIn ↗</a>
+            <a href={`${import.meta.env.BASE_URL}${strings.cvFile[lang]}`} target="_blank" rel="noreferrer" className="text-accent transition-colors hover:text-paper">{strings.cv[lang]} ↓</a>
           </div>
         </div>
         <div className="mt-16 flex flex-wrap items-center justify-between gap-3 border-t border-rule/70 pt-5 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">

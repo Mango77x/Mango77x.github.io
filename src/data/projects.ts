@@ -13,6 +13,7 @@ export interface Project {
   description: LocalizedText
   repo: string
   demo?: string
+  metrics?: { label: LocalizedText; value: string }[]
 }
 
 export const projects: Project[] = [
@@ -30,6 +31,12 @@ export const projects: Project[] = [
     },
     repo: 'https://github.com/Mango77x/MHForever',
     demo: 'https://mango77x.github.io/MHForever-site/',
+    metrics: [
+      { label: { en: 'Downloads', es: 'Descargas' }, value: '5,000+' },
+      { label: { en: 'Discord community', es: 'Comunidad en Discord' }, value: '200+' },
+      { label: { en: 'Releases', es: 'Versiones' }, value: '30+' },
+      { label: { en: 'GitHub stars', es: 'Estrellas en GitHub' }, value: '90+' },
+    ],
   },
   {
     index: '02',

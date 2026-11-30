@@ -11,8 +11,8 @@ function DrawingFrame({ children, label, code }: { children: ReactNode; label: s
       <svg viewBox="0 0 560 300" role="img" aria-label={label} className="relative block h-auto w-full text-ink">
         {children}
       </svg>
-      <div className="relative flex items-center justify-between border-t border-ink/20 px-3 py-2 font-mono text-[9px] uppercase tracking-[0.12em] text-ink/55">
-        <span>Conceptual system diagram · not to scale</span><span>AG / {code}</span>
+      <div className="relative flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-ink/20 px-3 py-2 font-mono text-[9px] uppercase tracking-[0.12em] text-ink/55">
+        <span className="whitespace-nowrap">Conceptual diagram · not to scale</span><span className="whitespace-nowrap">AG / {code}</span>
       </div>
     </div>
   )
@@ -30,8 +30,8 @@ function MHForeverDrawing() {
     <g className={node} strokeWidth="1.5">
       <rect x="25" y="112" width="65" height="66" rx="2"/><rect x="180" y="112" width="90" height="66" rx="2"/>
       <rect x="355" y="112" width="90" height="66" rx="2"/><rect x="490" y="112" width="55" height="66" rx="2"/>
-      <rect x="350" y="225" width="100" height="42" rx="2"/>
-      <rect x="180" y="42" width="90" height="46" rx="2"/>
+      <rect x="330" y="225" width="140" height="42" rx="2"/>
+      <rect x="160" y="42" width="130" height="46" rx="2"/>
     </g>
     <g fill="currentColor" fontSize="10" textAnchor="middle" fontFamily="monospace">
       <text x="57" y="140">GAME</text><text x="57" y="154">IMAGE</text>
