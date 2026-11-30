@@ -25,6 +25,15 @@ export const strings = {
     en: 'Interested in software engineering, simulation and complex technical systems.',
     es: 'Interesado en ingeniería de software, simulación y sistemas técnicos complejos.',
   },
+  specsLabel: { en: 'Specifications', es: 'Especificaciones' },
+  experienceLabel: { en: 'Current role', es: 'Puesto actual' },
+  experience: {
+    en: 'Full Stack Developer at Innopulse (2026 – present): production management software for the public sector in Java EE and Ruby on Rails.',
+    es: 'Desarrollador Full Stack en Innopulse (2026 – actualidad): software de gestión en producción para el sector público en Java EE y Ruby on Rails.',
+  },
+  cv: { en: 'Download CV (PDF)', es: 'Descargar CV (PDF)' },
+  cvFile: { en: 'cv/Antoine_Giz_Paulino_CV_EN.pdf', es: 'cv/Antoine_Giz_Paulino_CV_ES.pdf' },
+  archiveLabel: { en: 'Earlier work', es: 'Trabajos anteriores' },
   location: { en: 'Based in Spain', es: 'Con base en España' },
   langToggle: { en: 'ES', es: 'EN' },
 } as const

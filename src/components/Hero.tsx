@@ -28,19 +28,24 @@ export default function Hero() {
               <h1 className="hero-title">Antoine Giz<span>.</span></h1>
               <p className="mt-7 font-mono text-[10px] uppercase tracking-[0.18em] text-muted">MANGO77X / {strings.role[lang]}</p>
               <p className="mt-7 max-w-3xl text-base leading-[1.85] text-muted md:text-lg">{strings.thesis[lang]}</p>
+              <p className="mt-6 max-w-3xl border-l-2 border-accent pl-4 text-sm leading-7 text-paper/85">
+                <span className="mb-1 block technical-label text-accent">{strings.experienceLabel[lang]}</span>
+                {strings.experience[lang]}
+              </p>
             </div>
             <aside className="md:pb-1" data-reveal>
               <p className="mb-3 technical-label text-accent">{strings.focusLabel[lang]}</p>
               <p className="mb-6 text-sm leading-7 text-paper/85">{strings.focus[lang]}</p>
               <dl className="hero-index">
-                <div><dt>Discipline</dt><dd>Software systems</dd></div>
-                <div><dt>Focus</dt><dd>Simulation / Native</dd></div>
-                <div><dt>Record</dt><dd>Selected work</dd></div>
-                <div><dt>Revision</dt><dd>2026 / A</dd></div>
+                <div><dt>{lang === 'es' ? 'Puesto' : 'Role'}</dt><dd>Full Stack Developer</dd></div>
+                <div><dt>{lang === 'es' ? 'Empresa' : 'Company'}</dt><dd>Innopulse · 2026–</dd></div>
+                <div><dt>Stack</dt><dd>Java · Spring Boot · C++</dd></div>
+                <div><dt>{lang === 'es' ? 'Ubicación' : 'Based in'}</dt><dd>Madrid, {lang === 'es' ? 'España' : 'Spain'}</dd></div>
               </dl>
+              <a href={`${import.meta.env.BASE_URL}${strings.cvFile[lang]}`} target="_blank" rel="noreferrer" className="cv-button mt-4">{strings.cv[lang]} ↓</a>
             </aside>
           </div>
-          <div className="document-bottomline"><span>SELECTED TECHNICAL WORK</span><a href="#work" className="text-accent hover:text-paper">{strings.work[lang]} ↓</a><span>INDEX / 01—06</span></div>
+          <div className="document-bottomline"><span>SELECTED TECHNICAL WORK</span><a href="#work" className="text-accent hover:text-paper">{strings.work[lang]} ↓</a><span>INDEX / 01—04</span></div>
         </div>
       </div>
     </header>
